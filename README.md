@@ -1,5 +1,7 @@
 # CoreMem Claude Plugin
 
+> **CoreMem shut down on December 31, 2026.** This repository is archived and no longer maintained.
+
 A Claude Code plugin that connects your mems to your coding sessions. Claude loads relevant context automatically, and you can propose updates back to your mem store without leaving the editor.
 
 This plugin uses the [CoreMem MCP server](https://coremem.app/integrations) for all reads and writes.
